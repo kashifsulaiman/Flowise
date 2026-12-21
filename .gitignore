@@ -100,4 +100,6 @@
 ## S/MIME message
 *.smime
 *.vsix
-config.bat
+
+.env
+.env.*
